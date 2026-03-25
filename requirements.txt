@@ -1,0 +1,9 @@
+Flask
+Flask-SocketIO
+Flask-Login
+Flask-SQLAlchemy
+passlib
+python-dotenv
+treys
+eventlet
+requests
